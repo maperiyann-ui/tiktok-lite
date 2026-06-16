@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【ポイ活】一番おトクにTikTok Liteを始める方法！数千円分のポイントを確実に獲得する全手順</title>
+    <style>
+        /* ==========================================
+           CSS: 変数定義 & 基本スタイル
+           ========================================== */
+        :root {
+            --bg-dark: #0a0a0c;
+            --card-dark: #16161a;
+            --card-light: #222227;
+            --text-main: #ffffff;
+            --text-sub: #a1a1aa;
+            --tiktok-cyan: #00f2fe;
+            --tiktok-pink: #fe0979;
+            --accent-gold: #ffb703;
+            --success-green: #2ecc71;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans JP", sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 480px; /* スマホ表示に最適化 */
+            margin: 0 auto;
+            padding: 0 20px 100px 20px; /* 下部に固定ボタン用の余白 */
+        }
+
+        /* ==========================================
+           ヒーローセクション（ファーストビュー）
+           ========================================== */
+        .hero {
+            text-align: center;
+            padding: 40px 0 25px 0;
+            background: radial-gradient(circle at top, rgba(254,9,121,0.15) 0%, rgba(0,242,254,0.05) 50%, rgba(10,10,12,0) 100%);
+        }
+
+        .hero-badge {
+            background: linear-gradient(90deg, var(--tiktok-pink), var(--tiktok-cyan));
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 6px 16px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 0 15px rgba(254,9,121,0.4);
+        }
+
+        .hero-title {
+            font-size: 1.75rem;
+            font-weight: 900;
+            line-height: 1.4;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-title span.highlight {
+            background: linear-gradient(transparent 60%, rgba(254,9,121,0.4) 60%);
+            color: var(--tiktok-cyan);
+        }
+
+        .hero-sub {
+            font-size: 0.95rem;
+            color: var(--text-sub);
+            margin-top: 15px;
+        }
+
+        /* ==========================================
+           アピールカード（導入文）
+           ========================================== */
+        .appeal-card {
+            background: linear-gradient(135deg, var(--card-dark) 0%, #1e1e24 100%);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 25px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .appeal-card p {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+        .appeal-card p:last-child { margin-bottom: 0; }
+
+        .check-mark {
+            color: var(--tiktok-pink);
+            font-weight: bold;
+            margin-right: 6px;
+        }
+
+        /* ==========================================
+           強力なCTAボタン（共通）
+           ========================================== */
+        .cta-area {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .btn-cta {
+            display: block;
+            background: linear-gradient(45deg, var(--tiktok-pink), #ff0055, var(--tiktok-cyan));
+            background-size: 200% auto;
+            color: #fff;
+            text-align: center;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 18px 10px;
+            border-radius: 50px;
+            box-shadow: 0 4px 20px rgba(254, 9, 121, 0.4);
+            animation: pulse-glow 2s infinite, shine-move 3s infinite linear;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: transform 0.1s;
+        }
+
+        .btn-cta:active {
+            transform: scale(0.96);
+        }
+
+        .btn-sub-text {
+            font-size: 0.75rem;
+            display: block;
+            font-weight: normal;
+            opacity: 0.9;
+            margin-bottom: 2px;
+        }
+
+        .btn-notice {
+            font-size: 0.8rem;
+            color: var(--accent-gold);
+            margin-top: 10px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4px;
+        }
+
+        /* ==========================================
+           比較セクション（テーブル）
+           ========================================== */
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin: 45px 0 20px;
+            position: relative;
+            padding-left: 14px;
+        }
+
+        .section-title::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 15%;
+            height: 70%;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--tiktok-cyan), var(--tiktok-pink));
+            border-radius: 2px;
+        }
+
+        .table-wrapper {
+            overflow-hidden: hidden;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-dark);
+            font-size: 0.9rem;
+        }
+
+        th, td {
+            padding: 14px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+
+        th {
+            background-color: #1c1c22;
+            color: var(--text-sub);
+            font-weight: 600;
+        }
+
+        td:first-child {
+            text-align: left;
+            font-weight: bold;
+            color: var(--text-sub);
+            background-color: rgba(255,255,255,0.01);
+        }
+
+        .lite-col {
+            color: var(--tiktok-cyan);
+            font-weight: bold;
+            background-color: rgba(0,242,254,0.03);
+        }
+
+        /* ==========================================
+           交換先リスト
+           ========================================== */
+        .exchange-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .exchange-item {
+            background-color: var(--card-dark);
+            border: 1px solid rgba(255,255,255,0.03);
+            border-radius: 10px;
+            padding: 12px;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .exchange-item::before {
+            content: "●";
+            color: var(--success-green);
+            font-size: 0.6rem;
+        }
+
+        /* ==========================================
+           登録手順（タイムライン・ステップ）
+           ========================================== */
+        .step-timeline {
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .step-card {
+            background-color: var(--card-dark);
+            border: 1px solid rgba(255,255,255,0.04);
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        .step-badge {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: linear-gradient(90deg, #ff0055, var(--tiktok-pink));
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: bold;
+            padding: 3px 12px;
+            border-radius: 50px;
+            box-shadow: 0 2px 8px rgba(254,9,121,0.3);
+        }
+
+        .step-card.important-step {
+            border: 1px solid rgba(255, 183, 3, 0.3);
+            background: linear-gradient(180deg, var(--card-dark) 0%, rgba(255,183,3,0.02) 100%);
+        }
+        .step-card.important-step .step-badge {
+            background: var(--accent-gold);
+            color: #000;
+            box-shadow: 0 2px 8px rgba(255,183,3,0.3);
+        }
+
+        .step-title {
+            font-size: 1.05rem;
+            font-weight: bold;
+            margin-top: 5px;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .step-card.important-step .step-title {
+            color: var(--accent-gold);
+        }
+
+        .step-text {
+            font-size: 0.9rem;
+            color: var(--text-sub);
+        }
+
+        .alert-highlight {
+            background-color: rgba(255,102,102,0.15);
+            color: #ff6666;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* ==========================================
+           アコーディオン (FAQ)
+           ========================================== */
+        .faq-item {
+            background-color: var(--card-dark);
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.02);
+        }
+
+        .faq-q {
+            padding: 16px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #19191f;
+            user-select: none;
+        }
+
+        .faq-q::after {
+            content: "+";
+            font-size: 1.2rem;
+            color: var(--tiktok-cyan);
+            transition: transform 0.2s;
+        }
+
+        .faq-item.open .faq-q::after {
+            content: "−";
+            transform: rotate(180deg);
+        }
+
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.25s ease-out;
+            background-color: var(--card-dark);
+            color: var(--text-sub);
+            font-size: 0.9rem;
+        }
+
+        .faq-a-inner {
+            padding: 16px;
+            border-top: 1px solid rgba(255,255,255,0.02);
+        }
+
+        /* ==========================================
+           画面下部固定（追従）CTAボタン
+           ========================================== */
+        .fixed-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(180deg, rgba(10,10,12,0) 0%, rgba(10,10,12,0.95) 20%, #0a0a0c 100%);
+            padding: 15px 20px 20px 20px;
+            z-index: 999;
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.7);
+            display: none; /* JSでスクロール後に表示 */
+        }
+        
+        .fixed-cta .btn-cta {
+            max-width: 440px;
+            margin: 0 auto;
+            padding: 14px 10px;
+            font-size: 1.15rem;
+        }
+
+        /* ==========================================
+           アニメーションキーフレーム
+           ========================================== */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 4px 15px rgba(254, 9, 121, 0.4); }
+            50% { box-shadow: 0 4px 30px rgba(0, 242, 254, 0.6); }
+            100% { box-shadow: 0 4px 15px rgba(254, 9, 121, 0.4); }
+        }
+
+        @keyframes shine-move {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヒーローセクション -->
+    <div class="hero">
+        <div class="container" style="padding-bottom: 0;">
+            <div class="hero-badge">今だけの限定ポイ活企画！</div>
+            <h1 class="hero-title">
+                動画を見るだけで<br>数千円分ギフト！？<br>
+                <span class="highlight">TikTok Lite</span>の<br>最も安全な始め方ガイド
+            </h1>
+            <p class="hero-sub">手続きの順番を間違えると貰えない！？確実にポイントを獲得するための全手順を徹底解説します。</p>
+        </div>
+    </div>
+
+    <!-- メインコンテンツ -->
+    <div class="container">
+
+        <!-- 導入アピール -->
+        <div class="appeal-card">
+            <p><span class="check-mark">✔</span>動画を見るだけでみるみるポイントが貯まる！</p>
+            <p><span class="check-mark">✔</span>大手公式アプリだから安全・安心（登録無料）</p>
+            <p><span class="check-mark">✔</span>貯まったポイントはその場で電子マネー等に交換可能！</p>
+        </div>
+
+        <!-- CTAボタン① -->
+        <div class="cta-area">
+            <a href="#" class="btn-cta invite-link-target" target="_blank">
+                <span class="btn-sub-text">招待コード自動適用URL</span>
+                ＼今すぐ限定特典付きで始める／
+            </a>
+            <div class="btn-notice">⚠️バグ回避のため、必ずスマホのWi-Fiを切ってからタップ！</div>
+        </div>
+
+        <!-- TikTok Liteとは -->
+        <h2 class="section-title">TikTok Liteってなに？</h2>
+        <p style="font-size: 0.95rem; color: var(--text-sub); margin-bottom: 15px;">
+            TikTok Lite（ライト）は、通常のTikTokをもっと「軽快に」「通信量を抑えて」楽しめるように作られた公式の軽量版アプリです。
+        </p>
+        
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>機能・特徴</th>
+                        <th>通常TikTok</th>
+                        <th>TikTok Lite</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>アプリの重さ</td>
+                        <td>重い</td>
+                        <td class="lite-col">驚くほど軽い！</td>
+                    </tr>
+                    <tr>
+                        <td>ギガ（通信量）</td>
+                        <td>激しい</td>
+                        <td class="lite-col">節約モードあり</td>
+                    </tr>
+                    <tr>
+                        <td>お小遣い稼ぎ</td>
+                        <td>なし</td>
+                        <td class="lite-col">見るだけで貯まる！</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 交換先リスト -->
+        <h2 class="section-title">貯まったポイントの交換先</h2>
+        <p style="font-size: 0.95rem; color: var(--text-sub);">交換ボタンを押したあと、ほぼリアルタイム（即時）で手元に届くので安心です！</p>
+        <div class="exchange-grid">
+            <div class="exchange-item">PayPayポイント</div>
+            <div class="exchange-item">Amazonギフトカード</div>
+            <div class="exchange-item">楽天ポイント</div>
+            <div class="exchange-item">dポイント / au PAY</div>
+            <div class="exchange-item">えらべるPay</div>
+            <div class="exchange-item">Apple / Googleギフト</div>
+        </div>
+
+        <!-- 登録手順（最重要） -->
+        <h2 class="section-title">【重要】失敗しない獲得手順5ステップ</h2>
+        <p style="font-size: 0.9rem; color: #ff6666; font-weight: bold; margin-bottom: 20px;">
+            ※登録手順のミスによる「ポイント不付与エラー」が多発しています。必ず以下の通りに進めてください！
+        </p>
+
+        <div class="step-timeline">
+            <!-- STEP1 -->
+            <div class="step-card important-step">
+                <div class="step-badge">STEP 1 (最重要)</div>
+                <div class="step-title">スマホのWi-Fiを切る！</div>
+                <div class="step-text">
+                    通信環境の切り替わりで別端末だと誤判定されるバグを防ぐため、<span class="alert-highlight">必ずWi-Fiを切り、4G回線や5G回線（モバイル通信）の状態</span>にしてください。
+                </div>
+            </div>
+
+            <!-- STEP2 -->
+            <div class="step-card">
+                <div class="step-badge">STEP 2</div>
+                <div class="step-title">招待リンクからアプリをDL</div>
+                <div class="step-text">
+                    このページにある「紹介ボタン」をタップしてアプリストアへ移動し、インストールします。<br>
+                    <span class="alert-highlight">⚠️インストール完了後、まだアプリは開かないでください！</span>
+                </div>
+            </div>
+
+            <!-- STEP3 -->
+            <div class="step-card important-step">
+                <div class="step-badge">STEP 3 (忘れがち)</div>
+                <div class="step-title">もう一度このページから起動</div>
+                <div class="step-text">
+                    アプリのインストールが終わったら、ストアから直接開かずに、<span class="alert-highlight">もう一度このWebページに戻ってきて、再度ボタンをタップして</span>アプリを起動してください。これで紹介コードが確実に紐づきます。
+                </div>
+            </div>
+
+            <!-- STEP4 -->
+            <div class="step-card">
+                <div class="step-badge">STEP 4</div>
+                <div class="step-title">新規アカウント作成</div>
+                <div class="step-text">
+                    24時間以内に新規登録を行います。<br>
+                    ※通常のTikTokを使っている方は、既存のアカウントと連携させず、<span class="alert-highlight">一度もTikTokに使ったことがない別のメアドや連携方法</span>を選んでください。
+                </div>
+            </div>
+
+            <!-- STEP5 -->
+            <div class="step-card">
+                <div class="step-badge">STEP 5</div>
+                <div class="step-title">毎日のチェックイン</div>
+                <div class="step-text">
+                    無事に登録完了したら、アプリ内の「ギフト」タブから毎日欠かさずチェックインボタンを押すなど、指定のタスク（通常10日間）をクリアすればポイントが付与されます！
+                </div>
+            </div>
+        </div>
+
+        <!-- CTAボタン② -->
+        <div class="cta-area" style="margin-top: 40px;">
+            <a href="#" class="btn-cta invite-link-target" target="_blank">
+                <span class="btn-sub-text">招待コード自動適用URL</span>
+                ＼手順通りに特典付きで始める／
+            </a>
+            <div class="btn-notice">⚠️Wi-FiをOFFにしましたか？</div>
+        </div>
+
+        <!-- よくある質問 -->
+        <h2 class="section-title">よくある質問 (FAQ)</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-q">本当に一切お金はかかりませんか？</div>
+                <div class="faq-a">
+                    <div class="faq-a-inner">
+                        はい、完全に無料です。アプリ内課金などの要素もありません。運営会社（ByteDance）が新規ユーザー獲得のための広告費としてポイントを還元しているため、安心してご利用いただけます。
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">通常版アカウントがあっても対象になりますか？</div>
+                <div class="faq-a">
+                    <div class="faq-a-inner">
+                        基本的には「TikTok Liteを初めて利用する方」が対象です。通常版アカウントを持っている場合は、念のため通常版アプリを削除（ログアウト）した上で、Lite版の登録時に「これまで一度もTikTokに使ったことがない電話番号やメールアドレス」で新規作成すると成功確率が上がります。
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">「不明なエラー」が出て進めません…</div>
+                <div class="faq-a">
+                    <div class="faq-a-inner">
+                        多くの原因はWi-Fi回線の混雑や、同一IPによる制限です。一度Wi-Fiを完全に切り、スマホを再起動してから再度紹介リンクを踏み直してみてください。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 追従型（スクロール出現）CTAボタン -->
+    <div class="fixed-cta" id="floating-cta">
+        <a href="#" class="btn-cta invite-link-target" target="_blank">
+            ＼簡単お小遣い稼ぎ！特典付きリンク／
+        </a>
+    </div>
+
+    <!-- ==========================================
+       JavaScript: リンク一括管理 & インタラクション
+       ========================================== */ -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* ==========================================
+               【超重要】あなたの招待リンクをここに設定！
+               ========================================== */
+            const MY_INVITE_URL = "https://lite.tiktok.com/t/xxxxxxxxx/"; // ←ここにコピーした招待URLを貼り付けてください。
+
+            
+            // ページ内のすべての招待用リンクURLを一括置換
+            if(MY_INVITE_URL && MY_INVITE_URL !== "https://lite.tiktok.com/t/xxxxxxxxx/") {
+                const targets = document.querySelectorAll('.invite-link-target');
+                targets.forEach(el => {
+                    el.setAttribute('href', MY_INVITE_URL);
+                });
+            }
+
+            // FAQのアコーディオン挙動
+            const faqQuestions = document.querySelectorAll('.faq-q');
+            faqQuestions.forEach(q => {
+                q.addEventListener('click', () => {
+                    const item = q.parentElement;
+                    const answer = item.querySelector('.faq-a');
+                    
+                    // 他を閉じる処理（スッキリ見せるため）
+                    document.querySelectorAll('.faq-item').forEach(el => {
+                        if (el !== item && el.classList.contains('open')) {
+                            el.classList.remove('open');
+                            el.querySelector('.faq-a').style.maxHeight = null;
+                        }
+                    });
+
+                    item.classList.toggle('open');
+                    if (item.classList.contains('open')) {
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                    } else {
+                        answer.style.maxHeight = null;
+                    }
+                });
+            });
+
+            // 追従型CTAボタンの表示制御（スクロールしたらふわっと出る）
+            const floatingCta = document.getElementById('floating-cta');
+            window.addEventListener('scroll', () => {
+                // 画面を200px以上スクロールしたら下部固定ボタンを表示
+                if (window.scrollY > 200) {
+                    floatingCta.style.display = 'block';
+                } else {
+                    floatingCta.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
